@@ -8,7 +8,7 @@
 [![Wiki](image/doc-wiki.svg)][OpenTimer Wiki]
 [![License: MIT](./image/license_badge.svg)](./LICENSE)
 
-A High-Performance Timing Analysis Tool for VLSI Systems
+tems
 
 # Why OpenTimer?
 
